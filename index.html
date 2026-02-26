@@ -1,0 +1,2281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guntur Mirchi Karam – Authentic Guntur Sannam Red Chilli Powder</title>
+<meta name="description" content="Authentic Guntur Sannam Red Chilli Powder – Direct from Farmers. Pure, fiery, and farm-fresh from the heart of Andhra Pradesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --crimson: #8B0000;
+    --deep-red: #6B0000;
+    --fire: #C0392B;
+    --ember: #E74C3C;
+    --gold: #D4A017;
+    --gold-light: #F0C040;
+    --cream: #FDF6EC;
+    --warm-white: #FFFAF4;
+    --charcoal: #1A1008;
+    --brown: #3D1C02;
+    --text-dark: #2C1408;
+    --text-mid: #5C3D1E;
+    --text-light: #9B7A5A;
+    --border: rgba(139,0,0,0.12);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ─── NOISE TEXTURE ─── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+  }
+
+  /* ─── SCROLLBAR ─── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--cream); }
+  ::-webkit-scrollbar-thumb { background: var(--crimson); border-radius: 3px; }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 0 5%;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(253, 246, 236, 0.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s ease;
+  }
+
+  nav.scrolled {
+    background: rgba(253, 246, 236, 0.98);
+    box-shadow: 0 4px 24px rgba(139,0,0,0.08);
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .logo-icon {
+    width: 40px; height: 40px;
+    background: var(--crimson);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  .logo-main {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 900;
+    color: var(--crimson);
+    letter-spacing: 0.02em;
+  }
+
+  .logo-sub {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--text-light);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-mid);
+    letter-spacing: 0.04em;
+    transition: color 0.2s;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px; left: 0; right: 0;
+    height: 2px;
+    background: var(--crimson);
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+  }
+
+  .nav-links a:hover { color: var(--crimson); }
+  .nav-links a:hover::after { transform: scaleX(1); }
+
+  .nav-cta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .btn-primary {
+    background: var(--crimson);
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-primary:hover {
+    background: var(--deep-red);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(139,0,0,0.3);
+  }
+
+  .cart-btn {
+    width: 40px; height: 40px;
+    border: 1.5px solid var(--border);
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: all 0.2s;
+    position: relative;
+  }
+
+  .cart-btn:hover { border-color: var(--crimson); background: rgba(139,0,0,0.04); }
+
+  .cart-count {
+    position: absolute;
+    top: -6px; right: -6px;
+    width: 18px; height: 18px;
+    background: var(--crimson);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { width: 24px; height: 2px; background: var(--crimson); border-radius: 2px; transition: all 0.3s; }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    padding-top: 72px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .hero-left {
+    padding: 80px 5% 80px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(139,0,0,0.08);
+    border: 1px solid rgba(139,0,0,0.2);
+    color: var(--crimson);
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    width: fit-content;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .hero-badge span { font-size: 16px; }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 900;
+    line-height: 1.08;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+    animation: fadeUp 0.8s 0.1s ease both;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--crimson);
+  }
+
+  .hero-accent {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(56px, 7vw, 96px);
+    line-height: 0.9;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--crimson);
+    opacity: 0.15;
+    display: block;
+    margin-bottom: 24px;
+    animation: fadeUp 0.8s 0.15s ease both;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-desc {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--text-mid);
+    max-width: 480px;
+    margin-bottom: 40px;
+    font-weight: 400;
+    animation: fadeUp 0.8s 0.2s ease both;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: fadeUp 0.8s 0.3s ease both;
+  }
+
+  .btn-secondary {
+    color: var(--crimson);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.04em;
+    transition: gap 0.2s;
+  }
+
+  .btn-secondary:hover { gap: 12px; }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 56px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+    animation: fadeUp 0.8s 0.4s ease both;
+  }
+
+  .stat-item { display: flex; flex-direction: column; gap: 4px; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--crimson);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: var(--text-light);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .hero-right {
+    position: relative;
+    background: linear-gradient(135deg, #3D0000 0%, #6B0000 50%, #8B0000 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-right::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 70%, rgba(212,160,23,0.15) 0%, transparent 60%),
+                radial-gradient(circle at 70% 30%, rgba(231,76,60,0.2) 0%, transparent 50%);
+  }
+
+  .hero-visual {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 60px 40px;
+  }
+
+  .chilli-emoji-big {
+    font-size: 140px;
+    display: block;
+    animation: float 4s ease-in-out infinite;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4));
+    line-height: 1;
+  }
+
+  .hero-product-badge {
+    margin-top: 32px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 20px 28px;
+    display: inline-block;
+  }
+
+  .hero-product-badge p {
+    color: rgba(255,255,255,0.6);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .hero-product-badge h3 {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .hero-heat {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 10px;
+    justify-content: center;
+  }
+
+  .heat-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  .heat-dot.active { background: var(--gold-light); }
+
+  .floating-tag {
+    position: absolute;
+    background: var(--gold);
+    color: var(--charcoal);
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    animation: float 3s 1s ease-in-out infinite;
+  }
+
+  .tag-1 { top: 20%; left: 8%; }
+  .tag-2 { bottom: 28%; right: 6%; animation-delay: 1.5s; }
+
+  /* ─── MARQUEE ─── */
+  .marquee-wrap {
+    background: var(--crimson);
+    padding: 14px 0;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .marquee-track {
+    display: flex;
+    gap: 0;
+    animation: marquee 20s linear infinite;
+    width: max-content;
+  }
+
+  .marquee-item {
+    white-space: nowrap;
+    padding: 0 32px;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.9);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .marquee-item::after {
+    content: '🌶';
+    font-size: 16px;
+  }
+
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ─── SECTION COMMON ─── */
+  section { padding: 100px 8%; }
+
+  .section-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--crimson);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .section-tag::before {
+    content: '';
+    width: 28px; height: 2px;
+    background: var(--crimson);
+    border-radius: 2px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 900;
+    color: var(--text-dark);
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+
+  .section-title em { font-style: italic; color: var(--crimson); }
+
+  .section-desc {
+    font-size: 16px;
+    color: var(--text-mid);
+    max-width: 540px;
+    line-height: 1.7;
+  }
+
+  /* ─── ABOUT / STORY ─── */
+  .story-section {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .story-visual {
+    position: relative;
+  }
+
+  .story-img-main {
+    width: 100%;
+    aspect-ratio: 4/5;
+    background: linear-gradient(160deg, #6B0000, #3D0000);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .story-img-main::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 60%;
+    background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+  }
+
+  .story-img-overlay {
+    position: absolute;
+    bottom: 24px; left: 24px; right: 24px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .overlay-icon { font-size: 32px; }
+
+  .overlay-text p:first-child {
+    color: rgba(255,255,255,0.6);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .overlay-text p:last-child {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .story-floater {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 120px; height: 120px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 32px rgba(212,160,23,0.4);
+  }
+
+  .story-floater .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--charcoal);
+    line-height: 1;
+  }
+
+  .story-floater .lbl {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--brown);
+    text-align: center;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-top: 2px;
+  }
+
+  .story-content { padding-right: 20px; }
+
+  .story-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 40px;
+  }
+
+  .value-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.25s;
+  }
+
+  .value-card:hover {
+    border-color: rgba(139,0,0,0.3);
+    box-shadow: 0 4px 20px rgba(139,0,0,0.08);
+    transform: translateY(-2px);
+  }
+
+  .value-icon { font-size: 28px; margin-bottom: 10px; }
+  .value-title { font-size: 14px; font-weight: 700; color: var(--text-dark); margin-bottom: 4px; }
+  .value-desc { font-size: 13px; color: var(--text-light); line-height: 1.5; }
+
+  /* ─── PRODUCTS ─── */
+  .products-section { background: var(--warm-white); }
+
+  .products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .product-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(139,0,0,0.12);
+    border-color: rgba(139,0,0,0.25);
+  }
+
+  .product-card.featured {
+    border: 2px solid var(--gold);
+    box-shadow: 0 8px 32px rgba(212,160,23,0.15);
+  }
+
+  .product-badge-label {
+    position: absolute;
+    top: 16px; left: 16px;
+    background: var(--gold);
+    color: var(--charcoal);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 100px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .product-img {
+    height: 220px;
+    background: linear-gradient(135deg, #F5E6D3, #E8C9A0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .product-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 40px;
+    background: linear-gradient(to top, rgba(255,255,255,0.6), transparent);
+  }
+
+  .product-body { padding: 24px; }
+
+  .product-heat {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    margin-bottom: 10px;
+  }
+
+  .heat-pip {
+    width: 20px; height: 4px;
+    border-radius: 2px;
+    background: #E8D5C0;
+    transition: background 0.2s;
+  }
+
+  .heat-pip.on { background: var(--crimson); }
+
+  .heat-label {
+    font-size: 11px;
+    color: var(--text-light);
+    font-weight: 600;
+    margin-left: 8px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .product-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+    line-height: 1.2;
+  }
+
+  .product-origin {
+    font-size: 12px;
+    color: var(--text-light);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .product-desc {
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .product-variants {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+  }
+
+  .variant-btn {
+    padding: 6px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 6px;
+    background: transparent;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-mid);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .variant-btn:hover,
+  .variant-btn.active {
+    border-color: var(--crimson);
+    color: var(--crimson);
+    background: rgba(139,0,0,0.04);
+  }
+
+  .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .product-price { display: flex; flex-direction: column; }
+
+  .price-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--text-dark);
+    line-height: 1;
+  }
+
+  .price-per {
+    font-size: 11px;
+    color: var(--text-light);
+    font-weight: 500;
+    margin-top: 2px;
+  }
+
+  .add-to-cart {
+    background: var(--crimson);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s;
+  }
+
+  .add-to-cart:hover {
+    background: var(--deep-red);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(139,0,0,0.3);
+  }
+
+  /* ─── WHY CHOOSE US ─── */
+  .why-section {
+    background: linear-gradient(160deg, #3D0000 0%, #6B0000 60%, #8B0000 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .why-section::before {
+    content: '';
+    position: absolute;
+    top: -50%; right: -20%;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212,160,23,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .why-section::after {
+    content: '';
+    position: absolute;
+    bottom: -30%; left: -10%;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(231,76,60,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+    align-items: start;
+    position: relative;
+    z-index: 1;
+  }
+
+  .why-left .section-tag { color: var(--gold-light); }
+  .why-left .section-tag::before { background: var(--gold-light); }
+  .why-left .section-title { color: #fff; }
+  .why-left .section-desc { color: rgba(255,255,255,0.65); }
+
+  .why-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .why-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 28px;
+    transition: all 0.3s;
+    backdrop-filter: blur(4px);
+  }
+
+  .why-card:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(212,160,23,0.4);
+    transform: translateY(-4px);
+  }
+
+  .why-card-icon { font-size: 36px; margin-bottom: 16px; display: block; }
+
+  .why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .why-card p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.6;
+  }
+
+  /* ─── PROCESS ─── */
+  .process-section { background: var(--cream); }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 60px;
+    position: relative;
+  }
+
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 40px; left: 10%; right: 10%;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent, var(--crimson), var(--gold), var(--crimson), transparent);
+    z-index: 0;
+  }
+
+  .process-step {
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .step-circle {
+    width: 80px; height: 80px;
+    background: #fff;
+    border: 2px solid var(--crimson);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 24px;
+    box-shadow: 0 4px 20px rgba(139,0,0,0.12);
+    transition: all 0.3s;
+  }
+
+  .process-step:hover .step-circle {
+    background: var(--crimson);
+    box-shadow: 0 8px 32px rgba(139,0,0,0.3);
+  }
+
+  .step-num {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--crimson);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+  }
+
+  .step-desc { font-size: 13px; color: var(--text-light); line-height: 1.6; }
+
+  /* ─── TESTIMONIALS ─── */
+  .reviews-section { background: var(--warm-white); }
+
+  .reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 48px;
+  }
+
+  .rating-overall {
+    text-align: right;
+  }
+
+  .rating-big {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--crimson);
+    line-height: 1;
+  }
+
+  .rating-stars { font-size: 20px; letter-spacing: 2px; }
+  .rating-count { font-size: 13px; color: var(--text-light); margin-top: 4px; font-weight: 500; }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .review-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .review-card:hover {
+    border-color: rgba(139,0,0,0.25);
+    box-shadow: 0 8px 32px rgba(139,0,0,0.08);
+    transform: translateY(-4px);
+  }
+
+  .review-quote {
+    font-size: 48px;
+    color: var(--crimson);
+    opacity: 0.15;
+    font-family: 'Playfair Display', serif;
+    line-height: 0.8;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .review-text {
+    font-size: 15px;
+    color: var(--text-mid);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
+
+  .review-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .reviewer-info { display: flex; align-items: center; gap: 12px; }
+
+  .reviewer-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    background: var(--cream);
+  }
+
+  .reviewer-name { font-size: 14px; font-weight: 700; color: var(--text-dark); }
+  .reviewer-loc { font-size: 12px; color: var(--text-light); font-weight: 500; }
+  .review-stars { font-size: 14px; letter-spacing: 1px; }
+
+  /* ─── FSSAI / TRUST ─── */
+  .trust-section {
+    background: var(--cream);
+    padding: 60px 8%;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .trust-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .trust-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-light);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .trust-badges {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .trust-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: all 0.2s;
+  }
+
+  .trust-badge:hover {
+    border-color: rgba(139,0,0,0.25);
+    box-shadow: 0 4px 16px rgba(139,0,0,0.06);
+  }
+
+  .trust-badge-icon { font-size: 28px; }
+  .trust-badge-text { font-size: 13px; font-weight: 700; color: var(--text-dark); line-height: 1.2; }
+  .trust-badge-sub { font-size: 11px; color: var(--text-light); }
+
+  .trust-cta {
+    text-align: right;
+  }
+
+  .trust-cta p {
+    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+  }
+
+  /* ─── NEWSLETTER / CTA ─── */
+  .cta-section {
+    background: var(--charcoal);
+    padding: 80px 8%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '🌶';
+    position: absolute;
+    font-size: 300px;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.03;
+    pointer-events: none;
+  }
+
+  .cta-section .section-tag { justify-content: center; color: var(--gold-light); }
+  .cta-section .section-tag::before { background: var(--gold-light); }
+
+  .cta-section .section-title {
+    color: #fff;
+    max-width: 620px;
+    margin: 0 auto 16px;
+  }
+
+  .cta-section .section-desc {
+    color: rgba(255,255,255,0.55);
+    max-width: 480px;
+    margin: 0 auto 40px;
+    text-align: center;
+  }
+
+  .cta-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 480px;
+    margin: 0 auto;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cta-input {
+    flex: 1;
+    min-width: 220px;
+    padding: 14px 20px;
+    border: 1.5px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .cta-input::placeholder { color: rgba(255,255,255,0.35); }
+  .cta-input:focus { border-color: rgba(212,160,23,0.5); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #0D0600;
+    padding: 80px 8% 40px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 40px;
+  }
+
+  .footer-brand .logo-main { font-size: 20px; color: #fff; }
+  .footer-brand .logo-sub { color: rgba(255,255,255,0.4); }
+  .footer-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.45);
+    margin-top: 16px;
+    max-width: 280px;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .social-btn {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .social-btn:hover {
+    border-color: var(--crimson);
+    background: rgba(139,0,0,0.2);
+    transform: translateY(-2px);
+  }
+
+  .footer-col h4 {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-col ul li a:hover { color: rgba(255,255,255,0.85); }
+
+  .footer-contact { display: flex; flex-direction: column; gap: 12px; }
+
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.45);
+  }
+
+  .contact-item span:first-child { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.3); }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.3);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: rgba(255,255,255,0.6); }
+
+  /* ─── CART DRAWER ─── */
+  .cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  .cart-overlay.open { opacity: 1; pointer-events: all; }
+
+  .cart-drawer {
+    position: fixed;
+    top: 0; right: 0;
+    width: 400px;
+    height: 100vh;
+    background: var(--warm-white);
+    z-index: 2001;
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: -20px 0 60px rgba(0,0,0,0.2);
+  }
+
+  .cart-drawer.open { transform: translateX(0); }
+
+  .cart-header {
+    padding: 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .cart-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .cart-close {
+    width: 36px; height: 36px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    color: var(--text-mid);
+  }
+
+  .cart-close:hover { border-color: var(--crimson); color: var(--crimson); }
+
+  .cart-items { flex: 1; overflow-y: auto; padding: 24px; }
+
+  .cart-empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-light);
+  }
+
+  .cart-empty-icon { font-size: 56px; margin-bottom: 16px; display: block; }
+  .cart-empty h4 { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text-dark); margin-bottom: 8px; }
+  .cart-empty p { font-size: 14px; }
+
+  .cart-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    animation: fadeUp 0.3s ease;
+  }
+
+  .cart-item-img {
+    width: 64px; height: 64px;
+    background: linear-gradient(135deg, #F5E6D3, #E8C9A0);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+  }
+
+  .cart-item-info { flex: 1; }
+  .cart-item-name { font-size: 15px; font-weight: 700; color: var(--text-dark); margin-bottom: 2px; }
+  .cart-item-variant { font-size: 12px; color: var(--text-light); font-weight: 500; margin-bottom: 8px; }
+
+  .cart-item-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+  .qty-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 4px 8px;
+  }
+
+  .qty-btn {
+    width: 24px; height: 24px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .qty-btn:hover { background: var(--crimson); color: #fff; }
+  .qty-num { font-size: 14px; font-weight: 700; color: var(--text-dark); min-width: 20px; text-align: center; }
+
+  .cart-item-price { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 900; color: var(--crimson); }
+
+  .cart-footer {
+    padding: 24px;
+    border-top: 1px solid var(--border);
+    background: #fff;
+  }
+
+  .cart-subtotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  .cart-subtotal span:first-child { font-size: 14px; color: var(--text-light); font-weight: 500; }
+  .cart-subtotal .subtotal-amt { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 900; color: var(--text-dark); }
+
+  .cart-note {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .btn-checkout {
+    width: 100%;
+    background: var(--crimson);
+    color: #fff;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.25s;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-checkout:hover {
+    background: var(--deep-red);
+    box-shadow: 0 6px 24px rgba(139,0,0,0.3);
+  }
+
+  /* ─── TOAST ─── */
+  .toast {
+    position: fixed;
+    bottom: 32px; right: 32px;
+    background: var(--charcoal);
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 9999;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border-left: 4px solid var(--crimson);
+  }
+
+  .toast.show { transform: translateY(0); opacity: 1; }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: all 0.7s cubic-bezier(0.4,0,0.2,1);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ─── MOBILE NAV ─── */
+  .mobile-menu {
+    position: fixed;
+    top: 72px; left: 0; right: 0;
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 5%;
+    z-index: 999;
+    transform: translateY(-100%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    display: none;
+  }
+
+  .mobile-menu.open { transform: translateY(0); opacity: 1; }
+
+  .mobile-menu ul { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+
+  .mobile-menu a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: color 0.2s;
+  }
+
+  .mobile-menu a:hover { color: var(--crimson); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 1024px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-right { height: 360px; }
+    .hero-left { padding: 60px 5%; text-align: center; }
+    .hero-actions { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-desc { margin: 0 auto 40px; }
+    .hero-badge { margin: 0 auto 28px; }
+    .story-section { grid-template-columns: 1fr; gap: 48px; }
+    .story-content { padding-right: 0; }
+    .why-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .products-grid { grid-template-columns: 1fr 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; gap: 40px; }
+    .process-steps::before { display: none; }
+    nav .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .mobile-menu { display: block; }
+    .reviews-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    section { padding: 60px 5%; }
+    .products-grid { grid-template-columns: 1fr; }
+    .why-cards { grid-template-columns: 1fr; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; gap: 40px; }
+    .cart-drawer { width: 100%; }
+    .story-values { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr; }
+    .trust-inner { flex-direction: column; }
+    .trust-cta { text-align: left; }
+    .reviews-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .rating-overall { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">🌶</div>
+    <div class="logo-text">
+      <span class="logo-main">Guntur Mirchi Karam</span>
+      <span class="logo-sub">Est. in the fields of Guntur</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#products">Products</a></li>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+  </ul>
+  <div class="nav-cta">
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <a href="#products" class="btn-primary">Shop Now →</a>
+  </div>
+  <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#products" onclick="toggleMobile()">Products</a></li>
+    <li><a href="#story" onclick="toggleMobile()">Our Story</a></li>
+    <li><a href="#process" onclick="toggleMobile()">Process</a></li>
+    <li><a href="#reviews" onclick="toggleMobile()">Reviews</a></li>
+    <li><a href="#products" class="btn-primary" style="width:fit-content" onclick="toggleMobile()">Shop Now →</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-badge"><span>🌶</span> Straight from Guntur Farms</div>
+    <h1 class="hero-title">
+      The Fiercest<br><em>Chilli Powder</em><br>in India
+    </h1>
+    <span class="hero-accent">SANNAM</span>
+    <p class="hero-desc">
+      Authentic Guntur Sannam Red Chilli Powder — grown in the volcanic red soil of Andhra Pradesh, sun-dried, stone-ground, and delivered farm-direct to your kitchen.
+    </p>
+    <div class="hero-actions">
+      <a href="#products" class="btn-primary" style="padding:14px 32px;font-size:15px">Explore Products →</a>
+      <a href="#story" class="btn-secondary">Our Story ↓</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Pure & Natural</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3rd Gen</span>
+        <span class="stat-label">Farming Family</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <span class="floating-tag tag-1">🏆 FSSAI Certified</span>
+    <span class="floating-tag tag-2">🌿 No Additives</span>
+    <div class="hero-visual">
+      <span class="chilli-emoji-big">🌶️</span>
+      <div class="hero-product-badge">
+        <p>Our Signature Product</p>
+        <h3>Guntur Sannam Mirchi Karam</h3>
+        <div class="hero-heat">
+          <div class="heat-dot active"></div>
+          <div class="heat-dot active"></div>
+          <div class="heat-dot active"></div>
+          <div class="heat-dot active"></div>
+          <div class="heat-dot"></div>
+          <span style="color:rgba(255,255,255,0.5);font-size:12px;margin-left:8px;">Very Hot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Guntur Sannam Red Chilli</span>
+    <span class="marquee-item">Direct from Farmers</span>
+    <span class="marquee-item">100% Pure & Natural</span>
+    <span class="marquee-item">FSSAI Certified</span>
+    <span class="marquee-item">No Artificial Colors</span>
+    <span class="marquee-item">Stone Ground</span>
+    <span class="marquee-item">Guntur Sannam Red Chilli</span>
+    <span class="marquee-item">Direct from Farmers</span>
+    <span class="marquee-item">100% Pure & Natural</span>
+    <span class="marquee-item">FSSAI Certified</span>
+    <span class="marquee-item">No Artificial Colors</span>
+    <span class="marquee-item">Stone Ground</span>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="story-section reveal" id="story">
+  <div class="story-visual">
+    <div class="story-img-main">
+      🌶
+      <div class="story-img-overlay">
+        <span class="overlay-icon">👨‍🌾</span>
+        <div class="overlay-text">
+          <p>Our Farmers</p>
+          <p>Guntur District, Andhra Pradesh</p>
+        </div>
+      </div>
+    </div>
+    <div class="story-floater">
+      <span class="num">3rd</span>
+      <span class="lbl">Gen<br>Farmers</span>
+    </div>
+  </div>
+  <div class="story-content">
+    <span class="section-tag">Our Story</span>
+    <h2 class="section-title">Born in the<br><em>Red Soil of Guntur</em></h2>
+    <p class="section-desc">
+      Three generations ago, our family began growing Sannam chillies in the legendary red soil of Guntur — a region known worldwide for producing the hottest, most aromatic chillies on earth.
+    </p>
+    <p class="section-desc" style="margin-top:16px;">
+      Today, we skip the middlemen entirely. We grow, grind, and ship directly from our farm to your kitchen — so you get peak freshness and authentic flavour that no supermarket shelf can match.
+    </p>
+    <div class="story-values">
+      <div class="value-card">
+        <div class="value-icon">🌱</div>
+        <div class="value-title">Farm-Direct Sourcing</div>
+        <div class="value-desc">From our fields to your kitchen, no middlemen, no compromises.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🏺</div>
+        <div class="value-title">Traditional Stone Grinding</div>
+        <div class="value-desc">Ancient methods preserve full aroma and natural oils.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🚫</div>
+        <div class="value-title">Zero Additives</div>
+        <div class="value-desc">No artificial color, no preservatives, nothing but pure chilli.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">✅</div>
+        <div class="value-title">FSSAI Certified</div>
+        <div class="value-desc">Fully licensed and compliant with Indian food safety standards.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="products-header reveal">
+    <div>
+      <span class="section-tag">Our Products</span>
+      <h2 class="section-title">Choose Your<br><em>Level of Fire</em></h2>
+    </div>
+    <p class="section-desc" style="max-width:360px;">
+      Every variant is stone-ground fresh, sealed for maximum freshness, and shipped within 24 hours of your order.
+    </p>
+  </div>
+
+  <div class="products-grid">
+    <!-- Product 1 -->
+    <div class="product-card reveal" style="transition-delay:0.05s">
+      <div class="product-img">🌶️</div>
+      <div class="product-body">
+        <div class="product-heat">
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip"></div>
+          <div class="heat-pip"></div>
+          <span class="heat-label">Medium Hot</span>
+        </div>
+        <h3 class="product-name">Guntur Sannam Mirchi Karam</h3>
+        <div class="product-origin">📍 Guntur District, AP</div>
+        <p class="product-desc">Classic Guntur Sannam chilli powder — rich colour, bold flavour, medium-high heat. Perfect for everyday cooking.</p>
+        <div class="product-variants">
+          <button class="variant-btn active" onclick="selectVariant(this, 99)">250g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 189)">500g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 349)">1kg</button>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">
+            <span class="price-amount" id="price1">₹99</span>
+            <span class="price-per">incl. all taxes</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Sannam Mirchi Karam', this)">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 – Featured -->
+    <div class="product-card featured reveal" style="transition-delay:0.1s">
+      <div class="product-badge-label">⭐ Best Seller</div>
+      <div class="product-img" style="background:linear-gradient(135deg,#8B0000,#C0392B);">
+        <span style="font-size:80px;filter:drop-shadow(0 8px 16px rgba(0,0,0,0.3))">🔥</span>
+      </div>
+      <div class="product-body">
+        <div class="product-heat">
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip"></div>
+          <span class="heat-label">Very Hot</span>
+        </div>
+        <h3 class="product-name">Extra Hot Teja Mirchi Karam</h3>
+        <div class="product-origin">📍 Guntur District, AP</div>
+        <p class="product-desc">Teja variety — significantly hotter than Sannam. For those who don't fear the flame. Intense colour and fierce heat.</p>
+        <div class="product-variants">
+          <button class="variant-btn active" onclick="selectVariant(this, 119)">250g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 219)">500g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 399)">1kg</button>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">
+            <span class="price-amount" id="price2">₹119</span>
+            <span class="price-per">incl. all taxes</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Teja Mirchi Karam', this)">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card reveal" style="transition-delay:0.15s">
+      <div class="product-img" style="background:linear-gradient(135deg,#E8C9A0,#D4A017);">
+        <span style="font-size:80px">🫙</span>
+      </div>
+      <div class="product-body">
+        <div class="product-heat">
+          <div class="heat-pip on"></div>
+          <div class="heat-pip on"></div>
+          <div class="heat-pip"></div>
+          <div class="heat-pip"></div>
+          <div class="heat-pip"></div>
+          <span class="heat-label">Mild</span>
+        </div>
+        <h3 class="product-name">Byadgi Mirchi Karam</h3>
+        <div class="product-origin">📍 Guntur Blend</div>
+        <p class="product-desc">Deep ruby-red colour with mild heat. Ideal for curries where you want rich colour without overwhelming spice.</p>
+        <div class="product-variants">
+          <button class="variant-btn active" onclick="selectVariant(this, 109)">250g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 199)">500g</button>
+          <button class="variant-btn" onclick="selectVariant(this, 369)">1kg</button>
+        </div>
+        <div class="product-footer">
+          <div class="product-price">
+            <span class="price-amount" id="price3">₹109</span>
+            <span class="price-per">incl. all taxes</span>
+          </div>
+          <button class="add-to-cart" onclick="addToCart('Byadgi Mirchi Karam', this)">🛒 Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section" id="why">
+  <div class="why-grid">
+    <div class="why-left reveal">
+      <span class="section-tag">Why Choose Us</span>
+      <h2 class="section-title" style="color:#fff">The Guntur<br><em style="color:var(--gold-light)">Difference</em></h2>
+      <p class="section-desc" style="color:rgba(255,255,255,0.6);margin-top:16px;">
+        Every brand claims purity. We prove it — through our sourcing, our process, and the trust of hundreds of households across India.
+      </p>
+    </div>
+    <div class="why-cards reveal">
+      <div class="why-card">
+        <span class="why-card-icon">🌍</span>
+        <h3>GI-Tagged Origin</h3>
+        <p>Guntur is globally renowned for producing the world's finest chillies. Our farm sits at the heart of this legendary region.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-card-icon">⚡</span>
+        <h3>Farm to Door in 48hrs</h3>
+        <p>We grind only after you order. Your powder is never sitting on a warehouse shelf losing its potency.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-card-icon">🔬</span>
+        <h3>Lab Tested Purity</h3>
+        <p>Every batch is tested for pesticide residue and adulterants before it ships. Zero compromise on quality.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-card-icon">💚</span>
+        <h3>Farmer Fair Trade</h3>
+        <p>We pay our farming community above market rates. When you buy from us, you support real people.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="process">
+  <div style="text-align:center;" class="reveal">
+    <span class="section-tag" style="justify-content:center">How We Make It</span>
+    <h2 class="section-title" style="text-align:center">From Farm to <em>Your Kitchen</em></h2>
+    <p class="section-desc" style="text-align:center;margin:0 auto;">Every step is handled with care to preserve the natural oils, heat, and colour of our Guntur chillies.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal" style="transition-delay:0.05s">
+      <div class="step-circle">🌱</div>
+      <span class="step-num">Step 01</span>
+      <h3 class="step-title">Cultivate</h3>
+      <p class="step-desc">Sannam & Teja seeds sown in Guntur's iron-rich red soil. Zero synthetic growth boosters.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.1s">
+      <div class="step-circle">☀️</div>
+      <span class="step-num">Step 02</span>
+      <h3 class="step-title">Sun Dry</h3>
+      <p class="step-desc">Harvested chillies are sun-dried for 10–14 days on clean mats. No artificial dryers.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.15s">
+      <div class="step-circle">🏺</div>
+      <span class="step-num">Step 03</span>
+      <h3 class="step-title">Stone Grind</h3>
+      <p class="step-desc">Traditional chakki grinding preserves volatile oils and aroma lost in industrial milling.</p>
+    </div>
+    <div class="process-step reveal" style="transition-delay:0.2s">
+      <div class="step-circle">📦</div>
+      <span class="step-num">Step 04</span>
+      <h3 class="step-title">Seal & Ship</h3>
+      <p class="step-desc">Vacuum-sealed in food-grade pouches with FSSAI label. Shipped within 24hrs of order.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section" id="reviews">
+  <div class="reviews-header reveal">
+    <div>
+      <span class="section-tag">Customer Reviews</span>
+      <h2 class="section-title">What People<br><em>Are Saying</em></h2>
+    </div>
+    <div class="rating-overall">
+      <div class="rating-big">4.9</div>
+      <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+      <div class="rating-count">Based on 312 verified reviews</div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="review-card reveal" style="transition-delay:0.05s">
+      <span class="review-quote">"</span>
+      <p class="review-text">I've been searching for authentic Guntur mirchi for years — the kind my grandmother used. This is exactly it. The colour, the aroma, the heat — nothing compares to this.</p>
+      <div class="review-footer">
+        <div class="reviewer-info">
+          <div class="reviewer-avatar">👩</div>
+          <div>
+            <div class="reviewer-name">Padmavathi Reddy</div>
+            <div class="reviewer-loc">Hyderabad, Telangana</div>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+    </div>
+    <div class="review-card reveal" style="transition-delay:0.1s">
+      <span class="review-quote">"</span>
+      <p class="review-text">As a chef, I use a lot of chilli powder. This is on a completely different level than what you find in stores. The purity and freshness is immediately obvious when you open the pack.</p>
+      <div class="review-footer">
+        <div class="reviewer-info">
+          <div class="reviewer-avatar">👨‍🍳</div>
+          <div>
+            <div class="reviewer-name">Ravi Kumar</div>
+            <div class="reviewer-loc">Bengaluru, Karnataka</div>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+    </div>
+    <div class="review-card reveal" style="transition-delay:0.15s">
+      <span class="review-quote">"</span>
+      <p class="review-text">Ordered the Teja variety. Absolutely breathtaking heat — but the flavour underneath the heat is incredible. My biryani and curries have been completely transformed.</p>
+      <div class="review-footer">
+        <div class="reviewer-info">
+          <div class="reviewer-avatar">👨</div>
+          <div>
+            <div class="reviewer-name">Suresh Naidu</div>
+            <div class="reviewer-loc">Chennai, Tamil Nadu</div>
+          </div>
+        </div>
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BADGES -->
+<div class="trust-section reveal">
+  <div class="trust-inner">
+    <div>
+      <p class="trust-title">Certified & Trusted</p>
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <span class="trust-badge-icon">🏛️</span>
+          <div>
+            <div class="trust-badge-text">FSSAI Certified</div>
+            <div class="trust-badge-sub">Food Safety Compliant</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <span class="trust-badge-icon">🌿</span>
+          <div>
+            <div class="trust-badge-text">100% Natural</div>
+            <div class="trust-badge-sub">No Additives or Colors</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <span class="trust-badge-icon">🔬</span>
+          <div>
+            <div class="trust-badge-text">Lab Tested</div>
+            <div class="trust-badge-sub">Every Batch Verified</div>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <span class="trust-badge-icon">🚚</span>
+          <div>
+            <div class="trust-badge-text">Fast Shipping</div>
+            <div class="trust-badge-sub">Pan India Delivery</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust-cta">
+      <p>Ready to taste real Guntur fire?</p>
+      <a href="#products" class="btn-primary" style="font-size:15px;padding:14px 28px;">Shop Now →</a>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="reveal">
+    <span class="section-tag">Stay Connected</span>
+    <h2 class="section-title">Get <em>10% Off</em> Your First Order</h2>
+    <p class="section-desc">Subscribe for exclusive offers, new product launches, and recipes from Andhra's finest home cooks.</p>
+    <div class="cta-form">
+      <input type="email" class="cta-input" placeholder="Enter your email address..." id="emailInput">
+      <button class="btn-primary" style="padding:14px 24px;font-size:15px;" onclick="subscribeEmail()">Get Offer →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="text-decoration:none;margin-bottom:8px;display:inline-flex;">
+        <div class="logo-icon">🌶</div>
+        <div class="logo-text">
+          <span class="logo-main" style="font-size:18px;color:#fff;">Guntur Mirchi Karam</span>
+          <span class="logo-sub" style="color:rgba(255,255,255,0.4);">Est. in the fields of Guntur</span>
+        </div>
+      </a>
+      <p>Authentic Guntur Sannam Red Chilli Powder — grown, ground, and delivered farm-direct from the heart of Andhra Pradesh.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" title="Instagram">📸</a>
+        <a href="#" class="social-btn" title="Facebook">👤</a>
+        <a href="#" class="social-btn" title="WhatsApp">💬</a>
+        <a href="#" class="social-btn" title="YouTube">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#products">Sannam Mirchi Karam</a></li>
+        <li><a href="#products">Teja Mirchi Karam (Extra Hot)</a></li>
+        <li><a href="#products">Byadgi Mirchi Karam (Mild)</a></li>
+        <li><a href="#products">Bundle Packs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="footer-contact">
+        <div class="contact-item"><span>📍</span><span>Guntur District, Andhra Pradesh, India</span></div>
+        <div class="contact-item"><span>📞</span><span>+91 XXXXX XXXXX</span></div>
+        <div class="contact-item"><span>✉️</span><span>hello@gunturmirchikaram.com</span></div>
+        <div class="contact-item"><span>⏰</span><span>Mon–Sat, 9AM–6PM IST</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Guntur Mirchi Karam. All rights reserved. FSSAI Lic. No.: XXXXXXXXXX</p>
+    <ul class="footer-links">
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms of Service</a></li>
+      <li><a href="#">Shipping Policy</a></li>
+      <li><a href="#">Refund Policy</a></li>
+    </ul>
+  </div>
+</footer>
+
+<!-- CART OVERLAY -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart 🛒</h3>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">
+      <span class="cart-empty-icon">🛒</span>
+      <h4>Your cart is empty</h4>
+      <p>Add some Guntur fire to your order!</p>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span class="subtotal-amt" id="cartTotal">₹0</span>
+    </div>
+    <p class="cart-note">🚚 Free shipping on orders above ₹499</p>
+    <button class="btn-checkout" onclick="checkout()">Proceed to Checkout →</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <span>🌶</span>
+  <span id="toastMsg">Added to cart!</span>
+</div>
+
+<script>
+  // ─── CART STATE ───
+  let cart = [];
+
+  function getActiveVariant(card) {
+    const active = card.querySelector('.variant-btn.active');
+    return active ? active.textContent : '250g';
+  }
+
+  function getActivePrice(card) {
+    const priceEl = card.querySelector('.price-amount');
+    return priceEl ? priceEl.textContent : '₹99';
+  }
+
+  function selectVariant(btn, price) {
+    const card = btn.closest('.product-card');
+    card.querySelectorAll('.variant-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const priceEl = card.querySelector('.price-amount');
+    if (priceEl) priceEl.textContent = '₹' + price;
+  }
+
+  function addToCart(name, btn) {
+    const card = btn.closest('.product-card');
+    const variant = getActiveVariant(card);
+    const price = getActivePrice(card);
+    const priceNum = parseInt(price.replace('₹',''));
+
+    const existing = cart.find(i => i.name === name && i.variant === variant);
+    if (existing) {
+      existing.qty++;
+    } else {
+      cart.push({ name, variant, price: priceNum, qty: 1, emoji: card.querySelector('.product-img').textContent.trim().slice(0,2) });
+    }
+
+    updateCartUI();
+    showToast(`${name} (${variant}) added!`);
+
+    // button feedback
+    btn.textContent = '✓ Added';
+    btn.style.background = '#27ae60';
+    setTimeout(() => {
+      btn.textContent = '🛒 Add';
+      btn.style.background = '';
+    }, 1500);
+  }
+
+  function updateCartUI() {
+    const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+    const count = cart.reduce((s, i) => s + i.qty, 0);
+
+    document.getElementById('cartCount').textContent = count;
+    document.getElementById('cartTotal').textContent = '₹' + total;
+
+    const container = document.getElementById('cartItems');
+    const footer = document.getElementById('cartFooter');
+
+    if (cart.length === 0) {
+      container.innerHTML = `<div class="cart-empty"><span class="cart-empty-icon">🛒</span><h4>Your cart is empty</h4><p>Add some Guntur fire to your order!</p></div>`;
+      footer.style.display = 'none';
+    } else {
+      footer.style.display = 'block';
+      container.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item">
+          <div class="cart-item-img">${item.emoji || '🌶'}</div>
+          <div class="cart-item-info">
+            <div class="cart-item-name">${item.name}</div>
+            <div class="cart-item-variant">${item.variant}</div>
+            <div class="cart-item-controls">
+              <div class="qty-control">
+                <button class="qty-btn" onclick="updateQty(${idx}, -1)">−</button>
+                <span class="qty-num">${item.qty}</span>
+                <button class="qty-btn" onclick="updateQty(${idx}, 1)">+</button>
+              </div>
+              <span class="cart-item-price">₹${item.price * item.qty}</span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+  }
+
+  function updateQty(idx, delta) {
+    cart[idx].qty += delta;
+    if (cart[idx].qty <= 0) cart.splice(idx, 1);
+    updateCartUI();
+  }
+
+  function toggleCart() {
+    const drawer = document.getElementById('cartDrawer');
+    const overlay = document.getElementById('cartOverlay');
+    drawer.classList.toggle('open');
+    overlay.classList.toggle('open');
+    document.body.style.overflow = drawer.classList.contains('open') ? 'hidden' : '';
+  }
+
+  function checkout() {
+    if (cart.length === 0) return;
+    showToast('Redirecting to checkout...');
+    setTimeout(() => toggleCart(), 1000);
+  }
+
+  // ─── TOAST ───
+  let toastTimer;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    document.getElementById('toastMsg').textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+  }
+
+  // ─── EMAIL ───
+  function subscribeEmail() {
+    const email = document.getElementById('emailInput').value;
+    if (!email || !email.includes('@')) { showToast('Please enter a valid email!'); return; }
+    showToast('🎉 10% off code sent to ' + email + '!');
+    document.getElementById('emailInput').value = '';
+  }
+
+  // ─── NAV SCROLL ───
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // ─── MOBILE MENU ───
+  function toggleMobile() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // ─── REVEAL ON SCROLL ───
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ─── SMOOTH ANCHOR ───
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
